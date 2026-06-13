@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin Messenger | Connect Instantly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --dark: #0f172a;
+            --light: #f8fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 10%; }
+        .logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); }
+        
+        .hero { display: flex; align-items: center; justify-content: space-between; padding: 5rem 10%; gap: 4rem; }
+        .hero-content { flex: 1; }
+        h1 { font-size: 3.5rem; margin-bottom: 1.5rem; line-height: 1.1; }
+        p { font-size: 1.25rem; color: #64748b; margin-bottom: 2rem; }
+        .btn { background: var(--primary); color: white; padding: 1rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; }
+        
+        /* CSS CHAT MOCKUP */
+        .chat-container { width: 300px; height: 500px; background: white; border-radius: 40px; border: 8px solid #1e293b; padding: 20px; box-shadow: 20px 20px 60px #d1d5db; position: relative; }
+        .chat-bubble { padding: 12px 18px; border-radius: 20px; margin-bottom: 15px; font-size: 0.9rem; max-width: 80%; }
+        .received { background: #e2e8f0; align-self: flex-start; border-bottom-left-radius: 5px; }
+        .sent { background: var(--primary); color: white; align-self: flex-end; border-bottom-right-radius: 5px; margin-left: auto; }
+        
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; }
+            .chat-container { margin: 0 auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Odin.</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Messaging that moves at the speed of you.</h1>
+            <p>Secure, fast, and beautifully simple. Odin Messenger is the next generation of communication.</p>
+            <a href="#" class="btn">Get Started for Free</a>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-bubble received">Hey! Have you tried Odin yet?</div>
+            <div class="chat-bubble sent">Yes, it's incredibly fast!</div>
+            <div class="chat-bubble received">I love the clean interface.</div>
+            <div class="chat-bubble sent">Totally agree.</div>
+        </div>
+    </section>
+
+</body>
+</html>
